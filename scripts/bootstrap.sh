@@ -140,7 +140,7 @@ brew install fnm fzf gcc git mole
 
 # Install additional command line applications for work setup.
 if [[ $WORK == 'TRUE' ]]; then
-  brew install colima docker docker-compose gemini-cli go oven-sh/bun/bun uv
+  brew install colima docker docker-compose go oven-sh/bun/bun uv
 fi
 
 # Install GUI applications (Casks) for MacOS only. Add additional applications for work setup.
