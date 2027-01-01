@@ -1,0 +1,21 @@
+# Ghostty configuration, symlinked to `~/.config/ghostty/config.ghostty`.
+# See all options with `ghostty +show-config --default --docs`.
+
+# Custom color theme.
+theme = light:Xcode Light,dark:GitHub Dark Default
+
+# Keep the built-in font (JetBrains Mono with Nerd Font symbols), only bigger.
+font-size = 16
+
+# Window width and height.
+window-width = 120
+window-height = 30
+
+# Don't confirm when quitting.
+confirm-close-surface = false
+
+# Send `TERM=xterm-256color` over SSH, as remote hosts may not know `xterm-ghostty`.
+shell-integration-features = ssh-env
+
+# Auto update.
+auto-update = check

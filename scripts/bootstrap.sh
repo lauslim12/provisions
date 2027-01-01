@@ -149,7 +149,7 @@ if [[ $CASK == 'TRUE' ]]; then
   message "Installing GUI applications for MacOS..."
 
   if [[ $OSTYPE == 'darwin'* ]]; then
-    brew install --cask claude-code font-meslo-lg-nerd-font iterm2 stats visual-studio-code
+    brew install --cask claude-code ghostty stats visual-studio-code
 
     if [[ $WORK == 'TRUE' ]]; then
       brew install --cask slack zoom
@@ -206,6 +206,15 @@ if [[ $(cat "$HOME/.zshrc" | grep -c "source $HOME/$DOTFILES_NAME") -eq 0 ]]; th
   echo "source $HOME/$DOTFILES_NAME" >> $HOME/.zshrc
 else
   skip "Configuration has already been appended to '.zshrc', skipping this step..."
+fi
+
+# Symlink Ghostty's configuration into the XDG configuration directory.
+message "Symlinking Ghostty configuration..."
+if [[ -e $HOME/.config/ghostty/config.ghostty ]]; then
+  skip "Ghostty configuration has already existed, skipping this step..."
+else
+  mkdir -p $HOME/.config/ghostty
+  ln -s $PROVISIONS_DIRECTORY/dotfiles/ghostty/config.ghostty $HOME/.config/ghostty/config.ghostty
 fi
 
 ###############################################################################

@@ -6,7 +6,7 @@ This repository is my digital toolbox, a personal note to me if I ever get a new
 
 The project is structured like the following:
 
-- `dotfiles` contains my personal dotfiles for `iTerm2`, `oh-my-zsh`, `vscode`, and ordinary Terminal dotfiles.
+- `dotfiles` contains my personal dotfiles for `ghostty`, `oh-my-zsh`, `vscode`, and ordinary Terminal dotfiles.
 - `scripts` contains useful scripts for performing the provisioning and the after-provisioning needs (setup, updates, and the like).
 
 ## Notes
@@ -93,12 +93,6 @@ Configure MacOS:
 - System Preferences -> Displays -> Night Shift -> Schedule night light.
 - System Preferences -> Control Center -> Show `Weather` in menu bar.
 - Tidy up dock and desktop icons.
-
-Configure iTerm2:
-
-- iTerm2 -> Preferences -> Profiles -> Other Actions -> Import JSON Profiles.
-- iTerm2 -> Preferences -> Profiles -> Other Actions -> Set as Default.
-- iTerm2 -> Preferences -> Appearance -> Status Bar Location -> Bottom.
 
 Configure Windows:
 

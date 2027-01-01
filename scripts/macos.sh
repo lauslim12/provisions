@@ -108,15 +108,12 @@ defaults write com.apple.dock tilesize -int 48
 defaults write com.apple.dock show-process-indicators -bool true
 
 ###############################################################################
-# iTerm2                                                                      #
+# Terminal                                                                    #
 ###############################################################################
 
 # Enable Secure Keyboard Entry in Terminal.app.
 # See: https://security.stackexchange.com/a/47786/8918
 defaults write com.apple.terminal SecureKeyboardEntry -bool true
-
-# Don't display the prompt when quitting iTerm.
-defaults write com.googlecode.iterm2 PromptOnQuit -bool false
 
 ###############################################################################
 # Finishing                                                                   #
